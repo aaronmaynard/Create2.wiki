@@ -25,7 +25,7 @@ This is the method for downloading the image from the source.  We can obtain a c
 
 For flashing the OS to your microSD card you can use whichever program you like, I will cover Balena Etcher as it is my preferred and has a clean interface.  You can download it on the official [Balena website](https://www.balena.io/etcher/).  Once you download the appropriate software for your machine,  open up the program.  Select "Flash from file" and choose the Ubuntu 20.04 image that you downloaded earlier.  "Select target" and choose your device containing your microSD card, it may show multiple locations if has had a previous installation on it.  Select "Flash" to begin the decompressing process.  When the process is complete you may close Etcher and move the microSD card from your computer to the Raspberry Pi.
 
-### First Boot
+## First Boot
 
 Connect your RPi to a monitor via HDMI, as well as a keyboard.  If you would like it to immediately have a network connection, you can plug in an ethernet cable now. I will discuss how to establish a wireless connection further down.
 
