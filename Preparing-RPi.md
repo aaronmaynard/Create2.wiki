@@ -1,4 +1,4 @@
-## Preparing the Raspberry Pi
+## Installing Ubuntu
 
 To begin we need to get ROS running on an Ubuntu 20.04 image.  There are two ways of doing this; obtaining the image from source or using the Raspberry Pi Imager.  I will describe the process of both.
 
