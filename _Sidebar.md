@@ -1,6 +1,7 @@
-### Create2
+### Project
 [Home][home]
-### ROS on Create2
+
+### Setup
 [Preparing RPi][Preparing-RPi]
 
 [Installing ROS][Installing-ROS]
