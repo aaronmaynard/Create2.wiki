@@ -1,6 +1,6 @@
 ## Installing Ubuntu
 
-To begin we need to get ROS running on an Ubuntu 20.04 image.  There are two ways of doing this; obtaining the image from source or using the Raspberry Pi Imager.  I will describe the process of both.
+To begin we need to get ROS running on an Ubuntu 18.04 image.  There are two ways of doing this; obtaining the image from source or using the Raspberry Pi Imager.  I will describe the process of both.
 
 ### Quick and Easy Method
 
@@ -11,7 +11,7 @@ When opening the program you will see "Raspberry Pi Imager v1.6.2" ir similar in
  1. CHOOSE OS
  2. Other general purpose OS
  3. Ubuntu
- 4. Ubuntu Server 20.04.2 LTS (RPi 2/3/4/400)
+ 4. Ubuntu Server 18.04 for your appropriate architecture (usually ARM64)
 
 Next take the microSD card and plug it into the card reader or use an adapter if necessary.  Click CHOOSE STORAGE and select the SD card reader. 
 
@@ -21,7 +21,7 @@ Select WRITE and allow the program to finish its magic.  Once the process is com
 
 ### Detailed and Controlled Method
 
-This is the method for downloading the image from the source.  We can obtain a copy of Ubuntu Server 20.04 LTS image for the Raspberry Pi on the official [Ubuntu website](https://ubuntu.com/) .  Clicking on the Download dropdown, select **Raspberry Pi 2, 3 or 4** under **Ubuntu for IoT.**  We are downloading Ubuntu Server 20.04.2 LTS 32-bit for the armhf architecture.  The download should start automatically.
+This is the method for downloading the image from the source.  We can obtain a copy of Ubuntu Server 18.04 LTS image for the Raspberry Pi on the cdimage [Ubuntu website](https://cdimage.ubuntu.com/releases/18.04/release/) .  Scrolling down, select **	ubuntu-18.04.5-preinstalled-server-arm64+raspi3.img.xz**.  We are downloading Ubuntu Server 18.04.5 for the arm64 architecture.  The download should start automatically.
 
 For flashing the OS to your microSD card you can use whichever program you like, I will cover Balena Etcher as it is my preferred and has a clean interface.  You can download it on the official [Balena website](https://www.balena.io/etcher/).  Once you download the appropriate software for your machine,  open up the program.  Select "Flash from file" and choose the Ubuntu 20.04 image that you downloaded earlier.  "Select target" and choose your device containing your microSD card, it may show multiple locations if has had a previous installation on it.  Select "Flash" to begin the decompressing process.  When the process is complete you may close Etcher and move the microSD card from your computer to the Raspberry Pi.
 
@@ -37,7 +37,7 @@ Once you are logged in we will want to establish a network connection if you hav
 
 Next we need to see which interface we will use for our wireless connection.  type `ls /sys/class/net`and you should receive some interfaces.  My output looks like the following:
 
-![enter image description here](https://i.imgur.com/VLI2bna.png)
+![Network Information](https://i.imgur.com/VLI2bna.png)
 
 As my wireless LAN interface is wlan0, that is what I will use for my Netplan interface.  You could also encounter wlp2s0, wlp3s0 or similar.
 
@@ -95,6 +95,6 @@ ubuntu@ubuntu:~$ ip addr
 ```
 Once you have this number you can unplug your monitor and keyboard from the RPi.  From this point on we will be remotely connecting via SSH.  Open up a terminal supporting SSH and type `ssh ubuntu@192.168.#.###` where # is the rest of the local IP that the device was assigned.  As this will be the first time we are remotely connecting, we will be asked to establish a fingerprint, type `yes`.  Enter the password you typed in during setup, if you had followed the example it will be `create2`.  
 
-![enter image description here](https://i.imgur.com/7AZXVyh.jpg)
+![ifconfig](https://i.imgur.com/q293vVT.png)
 
 As long as you are connected to the same network as the RPi, you can connect with any device.  If you would like to connect outside of the network, you will need to set up port-forwarding, which you can find many tutorials online.
