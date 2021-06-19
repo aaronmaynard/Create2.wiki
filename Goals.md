@@ -27,3 +27,4 @@ Goals that are software focused. Possible dependencies on hardware goals.
     * Built in Create 2 speaker
     * Secondary speaker system 
 * Autonomous docking
+* Setting up a dashboard
