@@ -26,3 +26,4 @@ Goals that are software focused. Possible dependencies on hardware goals.
 * Control audio through ROS
     * Built in Create 2 speaker
     * Secondary speaker system 
+* Autonomous docking
