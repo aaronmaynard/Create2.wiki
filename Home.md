@@ -18,3 +18,9 @@ To follow along with this process you will need:
  - keyboard / monitor + HDMI cable
  - iRobot Create2 programmable robot
  - iRobot Create2 Serial-USB (should be included)
+
+Launch Instances:
+```bash
+roslaunch create_bringup create_2.launch
+roslaunch robot_gui_bridge websocket.launch
+```
