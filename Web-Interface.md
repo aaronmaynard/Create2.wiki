@@ -201,3 +201,7 @@ ubuntu@gir:/etc/apache2$ sudo nano mods-enabled/alias.conf
 Restart Apache services
 `
 ubuntu@gir:/etc/apache2$ sudo systemctl restart apache2.  We should now be able to control our robot from any computer on the network by accessing `http://<IP>/gui/`
+
+Now use your imagination to create your own dashboard!
+
+![dashboard](https://i.imgur.com/uDNISfo.png)
