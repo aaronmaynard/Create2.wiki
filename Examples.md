@@ -53,3 +53,7 @@ Twist: Moves the Create2 forward slowly
 PlaySong: Plays a song from an array
 
 `rostopic pub /play_song create_msgs/PlaySong "song: 0"`
+
+Send Message
+
+`rostopic pub /txt_msg std_msgs/String "data: 'Test message'" -1`
