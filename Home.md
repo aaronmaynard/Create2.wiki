@@ -59,3 +59,17 @@ UBEC SC/SC Converter 5V @ 3A - [Adafruit](https://www.adafruit.com/product/1385)
 |--|--|
 | Red | Vpwr |
 | Black | GND|
+
+# Running the robot
+
+`roscore`
+
+`roslaunch create_bringup create_2.launch`
+
+`roslaunch rosbridge_server rosbridge_websocket.launch`
+
+`roslaunch rplidar_ros rplidar.launch`
+
+`roslaunch hector_slam_launch tutorial_tif.launch`
+
+`roslaunch raspicam_node camerav1_1280x720.launch`
