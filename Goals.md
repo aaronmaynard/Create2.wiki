@@ -16,8 +16,8 @@ Goals that are software focused. Possible dependencies on hardware goals.
 * ~~Establish ROS on boot~~
     * ~~ROS Core~~
     * ~~Teleop~~
-* Enable teleop functionality
-    * Keyboard controls
+* ~~Enable teleop functionality~~
+    * ~~Keyboard controls~~
     * ~~Joystick controls~~
 * Control light system through RPi
     * Control lights based on state
