@@ -77,3 +77,9 @@ UBEC SC/SC Converter 5V @ 3A - [Adafruit](https://www.adafruit.com/product/1385)
 Reset Map
 
 `rostopic pub /syscommand std_msgs/String "reset"`
+
+ROS Remote
+
+`ROS_IP=192.168.0.1`
+
+`ROS_MASTER_URI=http://192.168.0.1:11311`
