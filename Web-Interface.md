@@ -207,4 +207,7 @@ Now use your imagination to create your own dashboard!
 ![dashboard](https://i.imgur.com/uDNISfo.png)
 
 Continue working with cameras!
+
 https://www.ross-robotics.co.uk/news/ros-web-tutorial-part-2-working-with-cameras
+
+http://192.168.86.162:8080/stream_viewer?topic=/image_raw&type=mjpeg&width=300&height=200
