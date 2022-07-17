@@ -205,3 +205,6 @@ ubuntu@gir:/etc/apache2$ sudo systemctl restart apache2.  We should now be able 
 Now use your imagination to create your own dashboard!
 
 ![dashboard](https://i.imgur.com/uDNISfo.png)
+
+Continue working with cameras!
+https://www.ross-robotics.co.uk/news/ros-web-tutorial-part-2-working-with-cameras
