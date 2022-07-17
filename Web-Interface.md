@@ -210,4 +210,8 @@ Continue working with cameras!
 
 https://www.ross-robotics.co.uk/news/ros-web-tutorial-part-2-working-with-cameras
 
+roslaunch my_camera my_camera.launch
+
+rosrun web_video_server web_video_server
+
 http://192.168.86.162:8080/stream_viewer?topic=/image_raw&type=mjpeg&width=300&height=200
