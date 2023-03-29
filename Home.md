@@ -43,6 +43,22 @@ Mini-iRobot DIN Connector Cable 6' - [Adafruit](https://www.adafruit.com/product
 | Purple | 1   | Vpwr | Roomba battery + (unregulated) |
 | Brown | 3 | RXD | 0 – 5V Serial input to Roomba |
 
+iRobot DIN Connector Cable
+
+|Pin|Description|
+|--|--|
+| 1 | Roomba RXD |
+| 2 | Roomba TXT |
+| 3 | GND |
+| 4 | Roomba PWR |
+| 5 | Roomba BRC |
+| 6 | Roomba BRC |
+| 7 | Roomba PWR |
+| 8 | GND |
+| 9 | Roomba TXD |
+| 10 | Roomba RXD |
+
+![Create2 Cable Pin Out](https://i.imgur.com/CdN4mGK.png)
 
 SPDT Slide Switch - [Adafruit](https://www.adafruit.com/product/805)
 
